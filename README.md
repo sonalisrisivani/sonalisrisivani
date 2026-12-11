@@ -1,57 +1,15 @@
-## Hi there 👋
-<a href="https://sonalisrisivani.github.io/portfolio/"> View My Professional Portfolio </a>
+# Hi, I’m Sonali 👋
 
-<h2>👤 Profile:</h2>
+I’m a Specialist Programmer at Infosys. I build C#/.NET APIs and Angular forms, and I’ve prototyped AI workflows with Semantic Kernel.
 
-<ul>
-  <li><b>Title:</b> Full Stack Software Engineer | Specialist Programmer L1</li>
-  <li><b>Focus:</b> Building scalable web services, backend APIs, and AI-powered applications.</li>
-  <li><b>Motto:</b> Figuring out...</li>
-</ul>
+## Open-source contributions
 
-<h2>🛠️ Core Technical Proficiency:</h2>
+- [LibreDB Studio](https://github.com/libredb/libredb-studio/pull/580): Added regression tests that check API documentation against four TypeScript interfaces. A maintainer confirmed the tests caught a removed documented field.
+- [sysknife](https://github.com/lacs-project/sysknife/pull/379): Added a CI check that catches broken links in the rendered mdBook, including links a source Markdown check misses.
 
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>Java, C#, Python, JavaScript, TypeScript, C, SQL</td>
-  </tr>
-  <tr>
-    <td><b>Backend & Frameworks</b></td>
-    <td>Spring Boot, ASP.NET Core, Node.js, Express, Flask, EF Core, REST APIs</td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>React.js, Angular, Three.js, HTML5, CSS3</td>
-  </tr>
-  <tr>
-    <td><b>AI & Machine Learning</b></td>
-    <td>Microsoft Semantic Kernel, RAG, HITL, MCP, A2A </td>
-  </tr>
-  <tr>
-    <td><b>Databases & Cloud</b></td>
-    <td>MySQL, MongoDB, Firebase (Firestore & Realtime), Azure</td>
-  </tr>
-  <tr>
-    <td><b>Tools & Workflows</b></td>
-    <td>Git, CI/CD, Postman, Agile/Scrum</td>
-  </tr>
-</table>
+## Projects
 
-<h3>🔗 Connect with me:</h3>
+- [Contract Snippets](https://github.com/sonalisrisivani/contract-snippets): A CLI that checks Markdown JSON examples against OpenAPI 3.1 in CI.
+- [Vibe Coding Harness](https://github.com/sonalisrisivani/vibe-coding-harness): A Next.js starter and workflow for building and testing projects one sprint at a time.
 
-<p>
-  <a href="mailto:sonalisrisivani@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-sonalisrisivani@gmail.com-red?style=for-the-badge&logo=gmail" alt="Email Badge">
-  </a>
-  <a href="https://www.linkedin.com/in/gsss/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn Badge">
-  </a>
-  <a href="https://github.com/sonalisrisivani" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub Badge">
-  </a>
-</p>
-
----
-
-![GitHub Activity Graph](https://ghchart.rshah.org/009A22/sonalisrisivani)
+[Portfolio](https://sonalisrisivani.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/gsss/) · [Email](mailto:sonalisrisivani@gmail.com)
